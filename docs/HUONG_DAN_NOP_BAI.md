@@ -8,7 +8,7 @@ repo git với 6 commit. Các việc dưới đây bạn tự làm vì cần tà
 ## 1. Đẩy code lên GitHub (Public)
 
 ```powershell
-cd "C:\Users\tuanb\CubeRunner"
+cd "C:\Users\tuanb\CubeRunner_BIT230047"
 git remote add origin https://github.com/<username>/CubeRunner_BIT230047.git
 git push -u origin main
 ```
