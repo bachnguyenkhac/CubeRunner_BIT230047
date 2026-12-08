@@ -17,9 +17,9 @@ trong màn chơi, nhặt hết các đồng xu đang xoay để giành chiến t
 
 ## Liên kết nộp bài
 
-- **GitHub:** `https://github.com/<username>/CubeRunner_BIT230047` *(thay username khi push)*
+- **GitHub:** https://github.com/bachnguyenkhac/CubeRunner_BIT230047
 - **Video thuyết minh:** `https://youtu.be/...` *(dán link sau khi quay)*
-- **Releases:** tải `CubeRunner_BIT230047_Windows.zip` (bản PC) và `CubeRunner.apk` (bản Android)
+- **Releases:** https://github.com/bachnguyenkhac/CubeRunner_BIT230047/releases (bản PC `CubeRunner_BIT230047_Windows.zip`; APK bổ sung sau)
 
 ## Cách chơi
 
