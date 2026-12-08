@@ -15,6 +15,12 @@ trong màn chơi, nhặt hết các đồng xu đang xoay để giành chiến t
 | Package name | `com.git.tuanbach` |
 | Nền tảng build | Windows (PC) ✔ — Android (xem hướng dẫn bên dưới) |
 
+## Liên kết nộp bài
+
+- **GitHub:** `https://github.com/<username>/CubeRunner_BIT230047` *(thay username khi push)*
+- **Video thuyết minh:** `https://youtu.be/...` *(dán link sau khi quay)*
+- **Releases:** tải `CubeRunner_BIT230047_Windows.zip` (bản PC) và `CubeRunner.apk` (bản Android)
+
 ## Cách chơi
 
 | Thao tác | PC | Android |
