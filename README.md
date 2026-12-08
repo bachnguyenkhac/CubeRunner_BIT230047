@@ -11,7 +11,7 @@ trong màn chơi, nhặt hết các đồng xu đang xoay để giành chiến t
 | Mã sinh viên | **BIT230047** |
 | Lớp | BIT |
 | Phiên bản Unity | **6000.6.12f1** (Unity 6.6) |
-| Template | 2D |
+| Template | 2D (camera Orthographic, Sprite, Physics 2D) |
 | Package name | `com.git.tuanbach` |
 | Nền tảng build | Windows (PC) ✔ — Android (xem hướng dẫn bên dưới) |
 
