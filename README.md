@@ -121,6 +121,9 @@ Trong Unity: `File > Build Settings` → chọn **Windows, Mac, Linux** → **Bu
 
 Bản build sẵn: thư mục `Build/Windows/CubeRunner.exe` (đã nén thành file zip đưa lên mục **Releases**).
 
+Ngoài ra có bản **đóng gói 1 file exe**: `Build/CubeRunner_BIT230047_Single.exe` — chỉ cần gửi đúng 1 file,
+khi chạy sẽ tự giải nén ra thư mục tạm rồi mở game (lần đầu chậm vài giây).
+
 ### Android (APK)
 
 Máy hiện tại **chưa cài Android Build Support**, nên chưa build được APK. Các bước bổ sung:
